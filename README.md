@@ -25,6 +25,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SHI648/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/SHI648/DSA/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SHI648/DSA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/SHI648/DSA/tree/master/0035-search-insert-position) |
 | [0051-n-queens](https://github.com/SHI648/DSA/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/SHI648/DSA/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/SHI648/DSA/tree/master/0059-spiral-matrix-ii) |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/SHI648/DSA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/SHI648/DSA/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/SHI648/DSA/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/SHI648/DSA/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
